@@ -189,8 +189,8 @@ importers:
         specifier: 2.6.11
         version: 2.6.11
       '@octokit/openapi-webhooks-types':
-        specifier: 12.2.0
-        version: 12.2.0
+        specifier: 12.2.1
+        version: 12.2.1
       '@tsconfig/node24':
         specifier: 24.0.6
         version: 24.0.6
@@ -328,8 +328,8 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@octokit/openapi-webhooks-types@12.2.0':
-    resolution: {integrity: sha512-akLRXeXspSB3jZDcfxEafNbpDbTQA/86Mshg7Wq6Hn5pKSKt6epct6nSZqxlnY4hdvPkZR7G1fDXqqUn7qoAQA==}
+  '@octokit/openapi-webhooks-types@12.2.1':
+    resolution: {integrity: sha512-9Z9hd9opyII0p2kMEjrKSpLw9Kdf6p/c3bcT/Xs4IOyNzQ9x5qVKlcImaIdZIZi1aYV83JZuIIcahr4eiLc72w==}
 
   '@oxc-project/types@0.156.0':
     resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
@@ -950,7 +950,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@octokit/openapi-webhooks-types@12.2.0': {}
+  '@octokit/openapi-webhooks-types@12.2.1': {}
 
   '@oxc-project/types@0.156.0': {}
 
